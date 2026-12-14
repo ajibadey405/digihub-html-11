@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Send Ajaytech a service enquiry using this accessible HTML form. Do not include passwords or confidential information.">
+<meta name="author" content="Ajaytech Integrated Systems Enterprises">
+<title>Service application | Ajaytech</title>
+</head>
+<body>
+<a href="#main-content">Skip to main content</a>
+<header id="top">
+<p><a href="../index.html"><img src="../images/ajaytech-mark.svg" alt="Ajaytech home" width="180" height="56"></a></p>
+<h1>Ajaytech Integrated Systems Enterprises</h1>
+<p>Technology that works. Support you can understand.</p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../services.html">Services</a></li>
+<li><a href="../blog.html">Technology notes</a></li>
+<li><a href="../contact.html">Contact</a></li>
+<li><a href="application.html">Service application</a></li>
+</ul>
+</nav>
+</header>
+<main id="main-content">
+<h2>Service application</h2>
+<p>Use this form to describe the help you need. Fields marked “required” must be completed. This demonstration form is static HTML and does not transmit or store submissions.</p>
+<form action="../contact.html" method="post">
+<fieldset><legend>Your contact details</legend>
+<p><label for="full-name">Full name (required)</label><br><input type="text" id="full-name" name="full-name" autocomplete="name" minlength="2" maxlength="80" required></p>
+<p><label for="email">Email address (required)</label><br><input type="email" id="email" name="email" autocomplete="email" required></p>
+<p><label for="phone">Telephone number</label><br><input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[+0-9() -]{7,20}" aria-describedby="phone-help"><br><small id="phone-help">Use 7 to 20 characters: digits, spaces, +, brackets or hyphens.</small></p>
+</fieldset>
+<fieldset><legend>Service details</legend>
+<p><label for="service">Service required (required)</label><br><select id="service" name="service" required><option value="">Choose a service</option><option value="website">Website development</option><option value="computer">Computer support</option><option value="network">Networking</option><option value="digital">Digital services</option><option value="other">Other enquiry</option></select></p>
+<p>How would you prefer us to respond? (required)</p>
+<p><input type="radio" id="reply-email" name="reply-method" value="email" required><label for="reply-email">Email</label></p>
+<p><input type="radio" id="reply-phone" name="reply-method" value="phone"><label for="reply-phone">Telephone</label></p>
+<p><input type="checkbox" id="follow-up" name="follow-up" value="yes"><label for="follow-up">I would like to receive a follow-up about this enquiry.</label></p>
+<p><label for="description">Describe what you need (required)</label><br><textarea id="description" name="description" rows="7" cols="50" minlength="20" maxlength="1500" required aria-describedby="description-help"></textarea><br><small id="description-help">Provide at least 20 characters. Do not include passwords, PINs, bank details or one-time codes.</small></p>
+</fieldset>
+<p><button type="submit">Submit service enquiry</button></p>
+</form>
+<p><a href="../index.html">Return to the Ajaytech home page</a> or <a href="../services.html">review our services</a>.</p>
+</main>
+<footer>
+<p><strong>Ajaytech Integrated Systems Enterprises</strong> — practical technology support for people and growing businesses.</p>
+<address id="contact-details">Email: <a href="mailto:hello@ajaytech.example">hello@ajaytech.example</a></address>
+<p><a href="#top">Back to top</a></p>
+</footer>
+</body>
+</html>
